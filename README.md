@@ -1,6 +1,6 @@
 # Send a Link to Kura
 
-A simple web application to instantly send links to my computer using Firebase Realtime Database.
+A simple web application to instantly send links to my devices using Firebase Realtime Database.
 
 ## Features
 - **Instant Sync**: Links sent via the web interface are immediately received by the local listener.
